@@ -1,4 +1,4 @@
-Normalmente l'aggiornamento della PWA avviena in maniera trasparente.
+Normalmente l'aggiornamento della PWA avviene in maniera trasparente.
 
 E' possibile rendere visibile la presenza di un aggiornamento seguendo uno dei seguenti esempi:
 
