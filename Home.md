@@ -1,5 +1,5 @@
 # Note di studio sullo sviluppo di una PWA
 
-Vai alle notifiche
+Vai alle <a href="notifiche">notifiche</a>
 
 
